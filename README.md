@@ -414,72 +414,13 @@ async function handleSettleProject() {
 
 ## 3 项目运行截图
 
-![image-20251106011259656](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011259656.png)
-
-![image-20251106011312478](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011312478.png)
-
-公证人界面如上。
-
-![image-20251106011353363](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011353363.png)
-
-![image-20251106011401002](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011401002.png)
-
-![image-20251106011407602](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011407602.png)
-
-玩家界面如上。
-
-![image-20251106011543228](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011543228.png)
-
-![image-20251106011556251](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011556251.png)
-
-![image-20251106011612431](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011612431.png)
-
-项目创建如上。
-
-![image-20251106011629092](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011629092.png)
-
-![image-20251106011654055](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011654055.png)
-
-下注过程如上。
-
-![image-20251106011712775](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011712775.png)
-
-![image-20251106011726645](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011726645.png)
-
-![image-20251106011736429](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011736429.png)
-
-![image-20251106011746794](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011746794.png)
-
-挂单过程如上。
-
-![image-20251106011809453](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011809453.png)
-
-![image-20251106011821117](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011821117.png)
-
-![image-20251106011829961](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011829961.png)
-
-购买过程如上。
-
-![image-20251106011914418](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011914418.png)
-
-![image-20251106011927978](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011927978.png)
-
-![image-20251106011944414](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106011944414.png)
-
-项目截止时间修改如上。
-
-![image-20251106012748474](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106012748474.png)
-
-![image-20251106012901524](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106012901524.png)
-
-![image-20251106012922092](C:\Users\K\AppData\Roaming\Typora\typora-user-images\image-20251106012922092.png)
-
-项目结算如上。
+详见“运行截图.pdf”。
 
 ## 4 参考内容
 
 课程的参考Demo：[DEMOs](https://github.com/LBruyne/blockchain-course-demos)
 
 快速实现 ERC721 和 ERC20：[模版](https://wizard.openzeppelin.com/#erc20)
+
 
 如何实现ETH和ERC20的兑换？ [参考讲解](https://www.wtf.academy/en/docs/solidity-103/DEX/)

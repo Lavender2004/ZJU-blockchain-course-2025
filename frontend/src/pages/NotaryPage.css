@@ -1,0 +1,92 @@
+.notary-page {
+    padding: 2rem;
+    background: #f9fafb;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+  
+  .page-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .status-bar {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    font-size: 0.95rem;
+    color: #374151;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  
+  .card h2 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    color: #111827;
+  }
+  
+  .input {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.6rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .button {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .button:hover {
+    background: #1d4ed8;
+  }
+  
+  .button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+  }
+  
+  .project-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+  }
+  
+  .project-table th,
+  .project-table td {
+    border: 1px solid #e5e7eb;
+    padding: 0.75rem;
+    text-align: center;
+    font-size: 0.95rem;
+  }
+  
+  .project-table th {
+    background: #f3f4f6;
+    font-weight: bold;
+  }
+  
+  .project-table tr:nth-child(even) {
+    background: #f9fafb;
+  }
+  
